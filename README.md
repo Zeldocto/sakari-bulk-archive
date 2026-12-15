@@ -4,6 +4,12 @@ Custom chromium component to allow extra features in Sakari text messaging servi
 
 This is dependent on the current Sakari version and may need to be updated if the website is updated. 
 
+# Install
+- Unzip the file.
+- In your browser, go to `chrome://extensions` (or click the puzzle piece) and turn on Developer mode in the top right.
+- Click "Load unpacked" and click the `sakari-bulk-archive` folder once, and click Select Folder.
+- Refresh hub.sakari.io.
+
 # Features:
 ## v1.0
 - Click to select: clicking a contact picture in the inbox list selects that conversation instead of opening it. The row gets an orange outline and the picture becomes an orange checkmark.
