@@ -1,5 +1,5 @@
 # sakari-bulk-archive
-**Last updated: Dec 14 2026**
+**Last updated: Dec 14 2026**  
 Custom chromium component to allow extra features in Sakari text messaging service.
 
 This is dependent on the current Sakari version and may need to be updated if the website is updated. 
